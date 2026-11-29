@@ -1,5 +1,13 @@
 # dte-chile
 
+[![Pruebas](https://github.com/saraivaruas/dte-chile/actions/workflows/ci.yml/badge.svg)](https://github.com/saraivaruas/dte-chile/actions/workflows/ci.yml)
+[![NuGet DteChile](https://img.shields.io/nuget/v/DteChile?logo=nuget&label=NuGet)](https://www.nuget.org/packages/DteChile)
+[![Descargas en NuGet](https://img.shields.io/nuget/dt/DteChile?label=descargas%20NuGet&color=blue)](https://www.nuget.org/packages/DteChile)
+[![Packagist saraivaruas/dte-chile](https://img.shields.io/packagist/v/saraivaruas/dte-chile?label=Packagist&logo=packagist&logoColor=white)](https://packagist.org/packages/saraivaruas/dte-chile)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)
+![.NET 8 y 10](https://img.shields.io/badge/.NET-8%20%7C%2010-512BD4?logo=dotnet&logoColor=white)
+
 **Biblioteca de facturación electrónica para Chile de alto nivel**: usted entrega los datos del documento (factura, boleta, guía, nota de crédito o débito) y ella arma el XML, calcula los totales, timbra, firma y lo envía al SII. Es de **software libre (licencia MIT)** y sirve para generar, timbrar, firmar y enviar **Documentos Tributarios Electrónicos (DTE)** al
 [SII de Chile](https://www.sii.cl), en **PHP 8.3+** (probada en 8.3, 8.4 y 8.5) y **C# / .NET** (8 y 10). Sin dependencias externas: no usa `ext-soap` ni
 paquetes de terceros.
@@ -13,6 +21,8 @@ paquetes de terceros.
 > - **No es asesoría tributaria ni contable.** Los cálculos (IVA 19 %, impuestos adicionales, retenciones) siguen las reglas publicadas, pero las tasas de
 >   impuestos adicionales y retenciones las debe indicar quien usa la biblioteca, porque cambian por ley.
 > - Se entrega «tal cual», sin garantía (ver [LICENSE](LICENSE)). Usted es responsable de lo que emite.
+
+![Flujo de dte-chile: datos, XML y totales, timbre, firma y envío al SII](docs/flujo.svg)
 
 ## Qué hace
 
