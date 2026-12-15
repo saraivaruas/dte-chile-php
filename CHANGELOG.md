@@ -2,9 +2,17 @@
 
 ## [Sin publicar]
 
+### Cambiado
+- La sincronización con `dte-chile-php` y `dte-chile-dotnet` copia también el código de conducta y las plantillas de *issue* y de *pull request*.
+
+### Agregado
+- `CODE_OF_CONDUCT.md`: código de conducta del proyecto.
+- Plantillas de *issue* (error y mejora, con el aviso de no publicar certificados ni datos reales) y de *pull request* con la lista de verificación de `CONTRIBUTING.md`.
+
 ### Documentación
 - README: insignias bajo el título (Pruebas, NuGet DteChile, Descargas en NuGet, Packagist saraivaruas/dte-chile, Licencia MIT, PHP 8.3+, .NET 8 y 10).
 - README: diagrama del flujo de emisión de un documento.
+- README: invitación a colaborar, con enlaces a los issues para una primera contribución y a los que piden ayuda.
 
 ## 0.4.0 — 2026-10
 - **Folios en su base de datos:** `PdoFolios` (PHP, cualquier base con PDO) y `DbFolios` (C#, cualquier `DbConnection`). Reserva cada folio con una actualización condicional, sin bloqueos largos, así dos servidores nunca entregan el mismo folio.

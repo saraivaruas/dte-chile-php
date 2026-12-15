@@ -1,0 +1,44 @@
+name: Error
+description: Algo no funciona como debería
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No publiques certificados, claves, CAF reales, RUT ni datos de contribuyentes reales**: reemplázalos por datos de prueba. Si es una vulnerabilidad, repórtala en privado (ver SECURITY.md).
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasó
+      description: Y qué esperabas que pasara.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      description: Si puedes, un fragmento de código mínimo con datos ficticios.
+    validations:
+      required: true
+  - type: dropdown
+    id: lenguaje
+    attributes:
+      label: Lenguaje
+      options:
+        - "PHP"
+        - "C# / .NET"
+        - "Ambos"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de dte-chile y del lenguaje
+      placeholder: "0.4.0, PHP 8.4"
+    validations:
+      required: true
+  - type: input
+    id: documento
+    attributes:
+      label: Tipo de documento
+      placeholder: "33 (factura electrónica)"

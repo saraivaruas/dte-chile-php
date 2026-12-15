@@ -22,6 +22,8 @@ paquetes de terceros.
 >   impuestos adicionales y retenciones las debe indicar quien usa la biblioteca, porque cambian por ley.
 > - Se entrega «tal cual», sin garantía (ver [LICENSE](LICENSE)). Usted es responsable de lo que emite.
 
+> **Se buscan colaboradores.** Puede ayudar con pruebas, ejemplos, documentación o funciones nuevas. Los cambios se hacen en el repositorio principal, [saraivaruas/dte-chile](https://github.com/saraivaruas/dte-chile); `dte-chile-php` y `dte-chile-dotnet` son copias de distribución que se actualizan solas. Si desea empezar, vea los [issues para una primera contribución](https://github.com/saraivaruas/dte-chile/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) o los que [piden ayuda](https://github.com/saraivaruas/dte-chile/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22); si tiene una idea o encontró un error, [abra un issue](https://github.com/saraivaruas/dte-chile/issues/new/choose). Los cambios entran por *pull request* (guía en [CONTRIBUTING.md](CONTRIBUTING.md)).
+
 ![Flujo de dte-chile: datos, XML y totales, timbre, firma y envío al SII](docs/flujo.svg)
 
 ## Qué hace

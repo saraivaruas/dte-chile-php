@@ -1,0 +1,37 @@
+name: Mejora o idea
+description: Proponer una función nueva o un cambio
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Si el cambio depende de una regla del SII, cita el documento oficial (resolución, instructivo o esquema).
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve
+      description: Cuéntanos qué necesitas hacer y qué te lo impide hoy.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué propones
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente oficial del SII (si aplica)
+      description: Un enlace, si lo hay.
+  - type: dropdown
+    id: implementar
+    attributes:
+      label: ¿Quieres implementarlo tú?
+      description: Si dices que sí, te orientamos antes de que empieces.
+      options:
+        - "Sí"
+        - "Sí, con orientación"
+        - "No, solo lo propongo"
+    validations:
+      required: true
